@@ -92,6 +92,26 @@ section .intro{color:var(--tx2);max-width:620px;margin:0 0 44px;font-size:17px}
 .ver{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:26px;font-size:14px;color:var(--tx3)}
 .ver a{color:var(--tx2)}
 
+/* the message Windows shows the first time, drawn step by step */
+.ws{scroll-margin-top:80px;margin-top:26px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:26px}
+.ws h3{font-size:20px;margin-bottom:6px}
+.ws>p{margin:0;color:var(--tx2);font-size:15px;max-width:760px}
+.ws2{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:20px}
+.ws2 figure{margin:0}
+.ws2 figcaption{margin-bottom:10px;font-size:15.5px;display:flex;align-items:center;gap:10px}
+.ws2 figcaption i{flex:none;width:26px;height:26px;border-radius:50%;background:var(--red);color:#fff;font:700 14px/26px Inter,sans-serif;text-align:center}
+.wm{background:#0a5a9c;color:#fff;border-radius:6px;padding:18px 18px 16px;min-height:186px;display:flex;flex-direction:column;font-size:13px;line-height:1.45}
+.wm strong{font-size:18px;font-weight:500;margin-bottom:8px}
+.wm u,.wm .go{outline:3px solid #ffd23e;outline-offset:3px;border-radius:3px}
+.wm u{font-weight:600;align-self:flex-start;margin:8px 0 0 3px}
+.wm .bt{margin-top:auto;padding-top:14px;display:flex;justify-content:flex-end;gap:12px}
+.wm .bt span{border:1px solid rgba(255,255,255,.75);padding:5px 16px}
+.wm .bt .go{font-weight:600}
+dialog{background:var(--bg2);color:var(--tx);border:1px solid var(--line2);border-radius:16px;padding:0;width:min(760px,calc(100vw - 28px));max-height:calc(100vh - 28px)}
+dialog::backdrop{background:rgba(0,0,0,.7)}
+dialog .ws{margin:0;border:0;border-radius:0;background:none}
+dialog .end{display:flex;justify-content:flex-end;padding:0 26px 24px}
+
 /* install */
 .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
 .st{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:24px}
@@ -121,7 +141,7 @@ footer .logo{font-size:16px;color:var(--tx)}
 
 @media (max-width:900px){
   .feat,.dl,.steps{grid-template-columns:1fr}
-  .screens,.two{grid-template-columns:1fr}
+  .screens,.two,.ws2{grid-template-columns:1fr}
   nav .links{display:none}
   nav .btn.sm{margin-left:auto}
   section{padding:70px 0}
@@ -198,6 +218,17 @@ footer .logo{font-size:16px;color:var(--tx)}
       <a class="file main" data-f="Linux-x64.AppImage"><div><div class="t">AppImage</div><div class="m"><span class="sz">127 MB</span> · runs on most distributions</div></div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v12m0 0-5-5m5 5 5-5M5 20h14"/></svg></a>
     </div>
   </div>
+  <div class="ws" id="winhelp">
+    <h3>Windows: the first time you open it</h3>
+    <p>Windows may show a blue message, because LumenWorship is new and not signed with a paid certificate yet. It takes two clicks, and only the first time.</p>
+    <div class="ws2">
+      <figure><figcaption><i>1</i><span>Click <b>More info</b></span></figcaption>
+        <div class="wm" role="img" aria-label="Drawing of the Windows message, with More info marked"><strong>Windows protected your PC</strong><span>Microsoft Defender SmartScreen prevented an unrecognized app from starting.</span><u>More info</u><div class="bt"><span>Don't run</span></div></div></figure>
+      <figure><figcaption><i>2</i><span>Click <b>Run anyway</b></span></figcaption>
+        <div class="wm" role="img" aria-label="Drawing of the same message after clicking More info, with Run anyway marked"><strong>Windows protected your PC</strong><span>App: Lumen-Worship-<span class="v">v1</span>-Windows-Setup.exe<br>Publisher: Unknown publisher</span><div class="bt"><span class="go">Run anyway</span><span>Don't run</span></div></div></figure>
+    </div>
+    <p style="margin-top:18px">If your browser stops the download first, open its downloads list, click the <b>three dots</b> beside the file and choose <b>Keep</b>. Only do this for files you downloaded from this website.</p>
+  </div>
   <div class="ver"><span>Version <span class="v">v1</span><span class="bn"></span> · <span id="relDate">December 2026</span></span><a id="allRel" target="_blank" rel="noopener">All releases on GitHub</a><a href="#install">How to install</a></div>
 </div></section>
 
@@ -209,7 +240,7 @@ footer .logo{font-size:16px;color:var(--tx)}
     <div class="st"><h3><svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 5.5 10.5 4.4v7.1H3zm0 13 7.5 1.1v-7H3zm8.5 1.2L21 21v-8.5h-9.5zm0-15.4v7.2H21V3z"/></svg>Windows</h3>
       <ol>
         <li>Double-click <b>Lumen-Worship-<span class="v">v1</span>-Windows-Setup.exe</b>. It installs in a few seconds, with no admin password, and adds LumenWorship to the Start menu.</li>
-        <li>If you see "Windows protected your PC", click <b>More info</b>, then <b>Run anyway</b>.</li>
+        <li>If you see "Windows protected your PC", click <b>More info</b>, then <b>Run anyway</b>. <a href="#winhelp">See pictures</a></li>
         <li>From then on, LumenWorship updates itself.</li>
       </ol>
     </div>
@@ -270,6 +301,8 @@ footer .logo{font-size:16px;color:var(--tx)}
   <span class="live" style="margin-left:auto">Version <span class="v">v1</span></span>
 </div></footer>
 
+<dialog id="winDlg" aria-labelledby="winDlgT"><div class="ws"></div><div class="end"><button class="btn sm" type="button">Got it</button></div></dialog>
+
 <script>
 // Downloads are hosted on GitHub Releases. The page shows the newest release:
 // it asks GitHub for it, and falls back to the version written in the page.
@@ -306,6 +339,17 @@ function updateHero() {
     mainFile.querySelector('.sz').textContent + ' · <a href="#download">Other systems</a>';
 }
 updateHero();
+
+// Clicking a Windows download also shows what to do when Windows asks.
+const dlg = document.getElementById('winDlg');
+document.addEventListener('click', e => {
+  const a = e.target.closest('a');
+  if (!a || !(a.closest('.os[data-os="win"]') || a.id === 'heroBtn' && os === 'win') || !dlg.showModal) return;
+  dlg.querySelector('.ws').innerHTML = document.getElementById('winhelp').innerHTML;
+  const h = dlg.querySelector('h3'); h.id = 'winDlgT'; h.textContent = 'Your download is starting. When you open it:';
+  dlg.showModal(); dlg.scrollTop = 0;
+});
+dlg.addEventListener('click', e => { if (e.target === dlg || e.target.closest('button')) dlg.close(); });
 
 fetch('https://api.github.com/repos/' + REPO + '/releases/latest')
   .then(r => r.ok ? r.json() : Promise.reject(r.status))
