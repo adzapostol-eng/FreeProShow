@@ -1,0 +1,34 @@
+LumenWorship Licence
+
+Copyright (c) 2026 the author of LumenWorship (github.com/adzapostol-eng).
+All rights reserved.
+
+1. What you may do
+   You may download, install and use LumenWorship free of charge, on any number
+   of computers, for personal, church, school, business or event use. Slides,
+   songs, media and services you make or show with it are yours, not the author's.
+
+2. What you may not do without the author's written permission
+   - copy, republish or share the software or its source code, except for your
+     own installation and backups;
+   - change it, or make and share other software based on it;
+   - sell, rent or sublicense it, or include it in another product;
+   - present it as your own, or remove this notice;
+   - use the LumenWorship name or logo for other software.
+
+3. Source code
+   The source code can be read in the public repository, but it is not open
+   source. Being able to see it gives no permission to use it beyond section 1
+   and what GitHub's Terms of Service allow on GitHub itself.
+
+4. Parts made by others
+   LumenWorship includes software, fonts and Bible texts made by others, such as
+   Electron, electron-updater, koffi, Transformers.js, ONNX Runtime and the QR
+   Code Generator for JavaScript.
+   Those parts stay under their own licences, and nothing here limits the rights
+   those licences give you.
+
+5. No warranty
+   The software is provided "as is", without warranty of any kind. As far as the
+   law allows, the author is not liable for any loss or damage from using it.
+   Nothing here removes rights that the law does not allow to be removed.
